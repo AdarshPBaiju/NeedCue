@@ -1,0 +1,4 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="288dp" android:height="288dp" android:viewportWidth="288" android:viewportHeight="288">
+    <path android:fillColor="@color/needcue_logo" android:fillType="evenOdd" android:pathData="M79.2 99.6531 L108.8283 80.1558 L166.9381 123.1646 L166.9381 157.1894 L101.9469 108.8283 L101.9469 177.2602 L117.2389 166.3646 L117.2389 182.0389 L79.2 207.8442 Z"/>
+    <path android:fillColor="@color/needcue_logo" android:fillType="evenOdd" android:pathData="M117.2389 132.9133 L172.2903 173.4372 L172.2903 105.1965 L208.8 80.1558 L208.8 182.6124 L171.7168 207.8442 L117.2389 166.3646 Z"/>
+</vector>

@@ -1,0 +1,5 @@
+<resources>
+    <color name="needcue_logo">#FFFFFFFF</color>
+    <color name="needcue_splash_background">#FF0C0C0E</color>
+    <color name="needcue_launcher_background">#FFFFFF</color>
+</resources>
